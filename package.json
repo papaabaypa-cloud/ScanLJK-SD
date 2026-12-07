@@ -1,0 +1,14 @@
+{
+  "name": "scanljk-sd",
+  "version": "1.0.0",
+  "description": "ScanLJK SD \u2014 Koreksi SAS/PAS Kamera untuk Android",
+  "private": true,
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/cli": "^6.2.0",
+    "@capacitor/core": "^6.2.0"
+  }
+}
